@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.2436cn/pepbmap",
+  "title": "PePbMap",
+  "description": "10-year historical financials & PE/PB/DY bands for 2,069 US, HK & China A-share stocks.",
+  "repository": {
+    "url": "https://github.com/2436cn/pepbmap-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pepbmap.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer pbm_live_... token from https://pepbmap.com/account?lang=en#mcp",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
