@@ -1,0 +1,13 @@
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    required:
+      - apiToken
+    properties:
+      apiToken:
+        type: string
+        title: PePbMap MCP Token
+        description: Bearer token (pbm_live_...) from https://pepbmap.com/account?lang=en#mcp (requires Annual or 1-Year Pass).
+  exampleConfig:
+    apiToken: pbm_live_YOUR_TOKEN_HERE
